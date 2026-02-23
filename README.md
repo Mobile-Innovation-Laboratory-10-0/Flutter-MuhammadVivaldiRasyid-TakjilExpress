@@ -59,3 +59,5 @@ Berikut adalah langkah-langkah untuk menjalankan aplikasi ini di lingkungan loka
 6. Aplikasi akan diluncurkan dan siap digunakan sebagai pengingat belanja takjil Anda!
 
 ---
+
+Dokumentasi Video : https://youtu.be/MXQEIcl9IqI
